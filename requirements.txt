@@ -1,0 +1,6 @@
+chromadb
+langchain-google-genai>=4.0.0,<5
+langgraph
+pytest
+python-dotenv
+streamlit
